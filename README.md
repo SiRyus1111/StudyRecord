@@ -252,6 +252,7 @@
 |26.11.28|[소켓 프로그래밍] 26.11.28(금) I/O 멀티플렉싱과 select() 함수|[링크](./Network/[소켓%20프로그래밍]%2026.11.28(금)%20I_O%20멀티플렉싱과%20select()%20함수.md)|
 |26.11.29|[소켓 프로그래밍] 26.11.28(토) Asynchronous Notification I/O 모델|[링크](./Network/[소켓%20프로그래밍]%2026.11.28(토)%20Asynchronous%20Notification%20I_O%20모델.md)|
 |26.11.29|[소켓 프로그래밍] 26.11.29(일) Overlapped I/O 모델|[링크](./Network/[소켓%20프로그래밍]%2026.11.29(일)%20Overlapped%20I_O%20모델.md)|
+|26.11.30|[소켓 프로그래밍] 26.11.30(월) IOCP(I/O Completion Port)|[링크](./Network/[소켓%20프로그래밍]%2026.11.30(월)%20IOCP(I_O%20Completion%20Port).md)|
 
 ---
 
