@@ -289,6 +289,7 @@
 |26.11.25|백준 1991 - 트리 순회|[링크](./ProblemSolving/boj1991.cpp)|
 |26.11.26|백준 7576 - 토마토|[링크](./ProblemSolving/boj7576.cpp)|
 |26.11.27|백준 9370 - 미확인 도착지|[링크](./ProblemSolving/boj9370.cpp)|
+|26.12.01|백준 10844 - 쉬운 계단 수|[링크](./ProblemSolving/boj10844.cpp)|
 
 ---
 
