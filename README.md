@@ -292,6 +292,7 @@
 |26.11.27|백준 9370 - 미확인 도착지|[링크](./ProblemSolving/boj9370.cpp)|
 |26.12.01|백준 10844 - 쉬운 계단 수|[링크](./ProblemSolving/boj10844.cpp)|
 |26.12.02|백준 16928 - 뱀과 사다리 게임|[링크](./ProblemSolving/boj16928.cpp)|
+|26.12.03|백준 2805 - 나무 자르기|[링크](./ProblemSolving/boj2805.cpp)|
 
 ---
 
