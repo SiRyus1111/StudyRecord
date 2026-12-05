@@ -295,6 +295,7 @@
 |26.12.03|백준 2805 - 나무 자르기|[링크](./ProblemSolving/boj2805.cpp)|
 |26.12.04|백준 2470 - 두 용액|[링크](./ProblemSolving/boj2470.cpp)|
 |26.12.05|백준 1018 - 체스판 다시 칠하기|[링크](./ProblemSolving/boj1018.cpp)|
+|26.12.05|백준 1244 - 스위치 켜고 끄기|[링크](./ProblemSolving/boj1244.cpp)|
 
 ---
 
