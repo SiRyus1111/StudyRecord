@@ -307,6 +307,7 @@
 |26.12.05|백준 1018 - 체스판 다시 칠하기|[링크](./ProblemSolving/boj1018.cpp)|
 |26.12.05|백준 1244 - 스위치 켜고 끄기|[링크](./ProblemSolving/boj1244.cpp)|
 |26.12.07|백준 11725 - 트리의 부모 찾기|[링크](./ProblemSolving/boj11725.cpp)|
+|26.12.08|백준 2156 - 포도주 시식|[링크](./ProblemSolving/boj2156.cpp)|
 
 ---
 
