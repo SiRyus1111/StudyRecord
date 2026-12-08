@@ -146,6 +146,13 @@
 
 ---
 
+### Database - 데이터베이스
+
+|날짜|주제|링크|
+|---|---|---|
+
+---
+
 ### Data Structure - 자료구조
 
 |날짜|주제|링크|
@@ -242,7 +249,7 @@
 |26.12.07|RingBuffer1.cpp|[링크](./Implementation/RingBuffer1.cpp)|
 |26.12.08|FixedSizeMemoryPool1.cpp|[링크](./Implementation/FixedSizeMemoryPool1.cpp)|
 |26.12.08|FixedSizeMemoryPool2.cpp|[링크](./Implementation/FixedSizeMemoryPool2.cpp)|
-|26.12.08|DoublyLinkedList2.cpp|[링크](./Implementation/DoublyLinkedList1.cpp)|
+|26.12.08|DoublyLinkedList1.cpp|[링크](./Implementation/DoublyLinkedList1.cpp)|
 
 ---
 
@@ -289,7 +296,7 @@
 |---|---|---|
 |26.03.08|백준 1504 - 특정한 최단 경로|[링크](./ProblemSolving/26_03_08(일)%20백준%201504%20-%20특정한%20최단%20경로.md)|
 |26.03.12|백준 2565 - 전깃줄(다이나믹 프로그래밍, LIS)|[링크](./ProblemSolving/[백준]26_03_12(목)%20백준%202565%20-%20전깃줄(다이나믹%20프로그래밍,%20LIS).md)|
-|26.11.20|백준 1103 - 피보나치 함수|[링크](./ProblemSolving/boj1003.cpp)|
+|26.11.20|백준 1003 - 피보나치 함수|[링크](./ProblemSolving/boj1003.cpp)|
 |26.11.20|백준 1149 - RGB 거리|[링크](./ProblemSolving/boj1149.cpp)|
 |26.11.20|벡준 1920 - 수 찾기|[링크](./ProblemSolving/boj1920.cpp)|
 |26.11.21|백준 2606 - 바이러스|[링크](./ProblemSolving/boj2606.cpp)|
